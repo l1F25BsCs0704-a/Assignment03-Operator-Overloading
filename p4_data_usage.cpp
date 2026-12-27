@@ -106,5 +106,8 @@ int main()
         op1<<"Total:"<<total<<endl;
         op1<<"Highest:"<<"Day"<<d1;
     }
+    //error: 'std::ostream& Data::operator<<(std::ostream&, const Data&)' must have exactly one argument
+    //without friend, C++ treats operator<< as a member of Data. A member already has the object on its left as a hidden argument, so it can take only one more, but yours has two (out and d). It can't be a member anyway, because in cout << a the left side is cout, not a Data object. The function also needs friend to read the private gb and mb.
+    //tHIS IS THE ONLY REASON WE USE FRIEND 
     return 0;
 }
