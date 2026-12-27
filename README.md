@@ -2,6 +2,8 @@
 Assignment 03 - Operator Overloading
 Name:-Muhammad Tallal Atif
 RollNo:-L1F25BSCS0704
+
+
 P1, p1_weight.cpp: Weight stores kg and grams. fix() turns every 1000 g into 1 kg, and the constructor calls it, so grams never reach 1000. operator+ adds two weights into a new object, and << prints it like 5 kg 750 g.
 
 P2, p2_player.cpp: Player stores a name and runs. ==, < and > compare runs only, so Ali and Hamza (both 85) are equal. != reverses the result of ==. main() uses > to find the top scorer.
