@@ -1,0 +1,5 @@
+Day1:-123 GB 234 MB
+Day2:-234 GB 234 MB
+Day3:-512 GB 345 MB
+Total:869 GB 813 MB
+Highest:Day3
